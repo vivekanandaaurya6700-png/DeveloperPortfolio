@@ -1,0 +1,31 @@
+
+LINUX SYSTEM PROFILE
+====================
+
+Project Name: DeveloperPortfolio
+Section: Linux - Q1
+Operating System: Linux
+Purpose: Learning Linux Commands
+
+SYSTEM INFORMATION
+-------------------
+1. Username: To be checked
+2. Hostname: To be checked
+3. Kernel: To be checked
+4. Current Date: To be checked
+5. Current Directory: To be checked
+
+COMMANDS USED
+-------------
+pwd
+ls
+whoami
+date
+uname -a
+hostname
+
+LEARNING OUTCOME
+----------------
+Learned basic Linux commands.
+Understood file and directory management.
+Learned how to check system information.
