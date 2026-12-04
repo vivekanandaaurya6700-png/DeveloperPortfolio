@@ -1,0 +1,66 @@
+$ cat linux_output.txt
+LINUX COMMAND PRACTICAL
+=======================
+
+1. USERNAME:
+vivek
+
+2. CURRENT DIRECTORY:
+/c/Users/vivek
+
+3. FILES AND FOLDERS:
+-vivekkushwaha2474-del/
+AppData/
+Application Data@
+Contacts/
+Cookies@
+Documents/
+Downloads/
+Favorites/
+Links/
+Local Settings@
+Music/
+My Documents@
+NTUSER.DAT
+NTUSER.DAT{ad382730-d259-11f1-9d5a-d4ab61443166}.TM.blf
+NTUSER.DAT{ad382730-d259-11f1-9d5a-d4ab61443166}.TMContainer00000000000000000001.regtrans-ms
+NTUSER.DAT{ad382730-d259-11f1-9d5a-d4ab61443166}.TMContainer00000000000000000002.regtrans-ms
+NetHood@
+New folder/
+New folder (2)/
+New folder (3)/
+New folder (4)/
+New folder (5)/
+New folder (6)/
+New folder (7)/
+OneDrive/
+Postman/
+PrintHood@
+README.md
+Recent@
+Saved Games/
+Searches/
+SendTo@
+Start Menu@
+Templates@
+Videos/
+bin/
+cse103_lab/
+hello.py
+index.html
+linux_output.txt
+main.py
+ntuser.dat.LOG1
+ntuser.dat.LOG2
+ntuser.ini
+simple.js
+
+4. DATE AND TIME:
+Fri Dec  4 19:38:07 IST 2026
+
+5. SYSTEM INFORMATION:
+MINGW64_NT-10.0-26300 vivek_maurya 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+
+6. HOSTNAME:
+vivek_maurya
+
